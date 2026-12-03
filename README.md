@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Srinivas Allanki</h1>
-<h3 align="center">AI Engineer · LLM agents, RAG systems and production computer vision</h3>
+<h3 align="center">Gen AI Engineer at Virtusa · LLM agents, LangGraph orchestration and production computer vision</h3>
 
 <p align="center">
   <a href="https://srinivasa06.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"/></a>
@@ -11,7 +11,7 @@
 
 ### 🙋 About me
 
-- 🤖 **AI Engineer** building LLM agents, RAG pipelines and real-time computer vision systems
+- 🤖 **Gen AI Engineer at Virtusa**, building LLM agents, RAG pipelines and real-time computer vision systems
 - 🎓 **MS in Data Analytics & Visualization**, Yeshiva University (Katz School), Dec 2025
 - ☁️ **AWS Certified ×2**: Solutions Architect Associate and Data Engineer Associate
 - 📄 **Published researcher**: driver fatigue detection with OpenCV DNN + CNN (96.8% accuracy)
@@ -22,9 +22,25 @@
 
 ### 💼 Experience
 
-- **AI Agent Builder Intern · NeuralSeek** (Oct–Dec 2025): built an LLM agent that automates employee performance evaluation from HR data and project metrics
-- **AI Research Assistant · KL University** (2022–23): intelligent parking system with MobileNetSSDv3 + Deep SORT on RTMP feeds, deployed with Docker; cut driver wait time by 40%
-- **Robotics & CV Intern · HunarPro Academy of Robotics** (2021–22): low-latency vision for autonomous robots on Jetson Nano, Raspberry Pi and Studica VMX
+**Gen AI Engineer · Virtusa** · *Nov 2026 – Present · Remote*
+
+**AI Engineer (Donegal Insurance Group) · TechPundits Inc.** · *Jun 2026 – Nov 2026 · Contract*
+- Replaced the OpenAI Assistants API with an in-house **LangChain/LangGraph** orchestration layer for a legacy reporting platform
+- Built an AI agent harness with compliance and policy gates, plus self-healing recovery when tool calls fail
+- Set up team-wide AI-assisted development with Claude Code and Windsurf, including custom skills and plugins
+- Built Quote Analysis dashboards (C#/.NET, SQL Server) tracking 700+ quote journeys; telemetry across 1M+ events/day
+
+**AI Agent Builder Intern · NeuralSeek** · *Oct 2025 – Dec 2025*
+- Built an LLM-powered HR analytics assistant that automates employee-performance queries
+
+**AI & Computer Vision Engineer · KL University** · *Aug 2022 – Nov 2023*
+- Real-time parking detection (MobileNet-SSDv3 + Deep SORT) that cut driver wait times by 40%; 23 RTMP feeds with NVIDIA DeepStream on Jetson Nano
+
+**Edge AI & Robotics Engineer · HunarPro Academy of Robotics** · *Jun 2021 – Jul 2022*
+- Raised robot target-detection accuracy from 64% to 89%; TensorFlow Lite recognition at 30+ FPS on embedded hardware
+
+**Machine Learning Engineer Intern · Aadhyaa Skills R&D** · *Feb 2020 – Apr 2021*
+- LabVIEW computer vision models (82% accuracy) with NI Smart Camera and DAQ at 17 FPS
 
 ---
 
@@ -38,6 +54,8 @@
 <img src="https://img.shields.io/badge/LLMs-412991?style=flat-square"/>
 <img src="https://img.shields.io/badge/RAG-6D28D9?style=flat-square"/>
 <img src="https://img.shields.io/badge/AI_Agents-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/>
 <img src="https://img.shields.io/badge/Prompt_Engineering-8B5CF6?style=flat-square"/>
 
 **Computer vision**<br/>
