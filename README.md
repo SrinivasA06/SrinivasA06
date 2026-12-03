@@ -96,13 +96,4 @@
 
 ---
 
-### 📈 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SrinivasA06&theme=tokyonight" alt="GitHub stats"/>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SrinivasA06&theme=tokyonight" alt="Top languages"/>
-</p>
-
----
-
 <p align="center">⭐ Thanks for stopping by. Let's connect on <a href="https://www.linkedin.com/in/srinivas-allanki-b654381aa/">LinkedIn</a>!</p>
